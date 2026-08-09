@@ -33,3 +33,5 @@ test-results/*
 .scannerwork
 eslint-report.json
 blob-report/*
+bag/spot_sample_bag_all_data.bag
+lichtblick-dist.zip
