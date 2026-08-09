@@ -1,0 +1,22 @@
+{
+  "name": "@lichtblick/waymo-open-dataset",
+  "version": "1.0.0",
+  "license": "MPL-2.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc --build",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@lichtblick/mcap-support": "workspace:*",
+    "@mcap/core": "^2.3.0",
+    "protobufjs": "^7.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.9.3",
+    "rimraf": "6.0.1",
+    "typescript": "6.0.3"
+  }
+}
